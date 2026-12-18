@@ -1,0 +1,34 @@
+# EOO / AOO run settings. Paths are relative to where you run the command.
+
+input = ["examples/example_occurrences.csv"]   # files and/or folders of CSVs
+output_dir = "eoo_aoo_output"
+
+# Column names in your files
+lon_col = "longitude"
+lat_col = "latitude"
+species_col = "species"        # if a file has no such column, its file name is the species
+year_col = "year"
+status_col = "status"
+uncertainty_col = "uncertainty_m"
+
+# Record filters: delete a line to switch the filter off
+# min_year = 1990
+# max_uncertainty_m = 2000
+exclude_status = ["introduced", "vagrant", "extinct", "possibly_extinct"]
+min_records = 1
+
+# Method
+cell_size_m = 2000             # IUCN reference scale, do not change for Criterion B
+grid_shifts = 4                # 4 x 4 grid origins tried
+# target_crs = "EPSG:6933"     # default: equal-area projection centred on each species
+
+# Outputs
+write_maps = true
+write_spatial = true
+
+# Map background. Needs internet when maps are made; tiles are cached in basemap_cache_dir.
+# "none" (default), "osm", "opentopomap", "esri_imagery", "carto_light"
+# The credit each provider requires (e.g. "(C) OpenStreetMap contributors") is printed on every map.
+basemap = "none"
+# basemap_zoom = 10            # default: chosen from the map extent
+basemap_cache_dir = ".tile_cache"

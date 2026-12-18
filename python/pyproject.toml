@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eoo-aoo"
+version = "1.0.0"
+description = "EOO and AOO from species occurrence records for IUCN Red List Criterion B"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pandas", "scipy", "matplotlib"]
+
+[project.optional-dependencies]
+geo = ["pyproj", "geopandas", "shapely"]
+maps = ["contextily", "xyzservices"]
+test = ["pytest"]
+
+[project.scripts]
+eoo-aoo = "eoo_aoo.cli:main"
+
+[tool.setuptools]
+packages = ["eoo_aoo"]

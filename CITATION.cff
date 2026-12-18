@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this tool, please cite it as below."
+title: "eoo-aoo: EOO and AOO from species occurrence records for IUCN Red List Criterion B"
+version: 1.0.0
+date-released: "2026-12-18"
+authors:
+  - family-names: "Latifiana"
+    given-names: "Kurnia"
+repository-code: "https://github.com/klatifiana/iucn-eoo-aoo"
+license: "MIT"
